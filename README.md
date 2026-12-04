@@ -12,7 +12,7 @@
 
 ### ⚖️ Syntelix
 
-AI operations for law firms, serving 3 active firms with Claude based workflows. One of the 5 highlighted projects at Shell LiveWIRE Brasil (Iniciativa Jovem) 2026, backed by the startup programs of Cloudflare, MongoDB, ElevenLabs and Sentry.
+AI operations for law firms, serving 3 active firms with Claude based workflows. One of the 5 highlighted projects at [Shell LiveWIRE Brasil (Iniciativa Jovem)](https://iniciativajovem.ciedseduca.org.br/) 2026, backed by the startup programs of [Cloudflare](https://www.cloudflare.com/startups/), [MongoDB](https://www.mongodb.com/solutions/startups), [ElevenLabs](https://elevenlabs.io/startup-grants) and [Sentry](https://sentry.io/for/startups/).
 
 - **[Cordélia Saúde](https://syntelix.ia.br/direito-da-saude)** *(private code, [live demo](https://syntelix.ia.br/direito-da-saude/demonstracao))*. A digital paralegal for health law firms. It organizes facts with their sources before any analysis, and the decision stays with the lawyer. Cloudflare Worker exposing an MCP server behind Cloudflare Access, 470+ commits since Sep 2026, 150+ test files, 6 CI workflows (including mutation testing with Stryker) and a 39 scenario eval suite that requires zero false accepts.
 - **Intimado** *(open source, coming soon)*. Finds court notices in DJEN, marks every slice as complete, incomplete or confirmed empty, and suggests deadlines with the full calculation. TypeScript monorepo with a SQLite ledger and a plugin for Claude Code, Codex and Antigravity. Recall benchmark with 50 synthetic notices and lawyer labels kept out of the agent's context. 18 ADRs.
