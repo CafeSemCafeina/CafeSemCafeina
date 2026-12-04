@@ -23,7 +23,7 @@ AI operations for law firms, serving 3 active firms with Claude based workflows.
 
 - **[MilpaTec](https://github.com/MilpaTec)**. Machine learning and chemometrics models for a smart water monitoring probe. I also ran an internal generative AI workshop for researchers from undergrad to PhD.
 - **[experimento-prompt-engineering](https://github.com/CafeSemCafeina/experimento-prompt-engineering)**. A reproducible prompt engineering and DSPy experiment on sentiment analysis.
-- **Interview scheduling agent for Minerva eRacing** *(UFRJ course project, team of 6, deployed for the team)*. Scheduling modeled as constraint satisfaction with OR-Tools CP-SAT, with an LLM explaining each interview panel.
+- **Interview scheduling agent for Minerva eRacing** *(UFRJ course project, team of 6, [live demo](https://minervaracing.syntelix.ia.br/demonstracao))*. Interview scheduling modeled as a mathematical optimization problem and solved with HiGHS, with an LLM explaining each interview panel. In the demo, with the same interviewer team and the same 46 applicants, interviews held went from 36 to 44, total team time dropped by 20 hours and the busiest interviewers went from 5 interviews a day to at most 3.
 
 ### 🎙️ Community
 
