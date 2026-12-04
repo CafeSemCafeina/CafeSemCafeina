@@ -1,0 +1,43 @@
+# Hi, I'm David 👋
+
+### AI Engineer · Founder of [Syntelix](https://syntelix.ia.br)
+
+* ⚖️  Building AI agents for legal operations in Brazil
+* 🧪  Agents write the code, tests and evals decide what ships
+* 🎓  Mathematical and Earth Sciences (BCMT) at [UFRJ](https://ufrj.br)
+* 🌎  Based in Rio de Janeiro 🇧🇷
+* 🧭  Project rule I live by: *"a collection error never becomes 'no results'"*
+
+## 🚀 What I'm building
+
+### ⚖️ Syntelix
+
+AI operations for law firms, serving 3 active firms with Claude based workflows. One of the 5 highlighted projects at Shell LiveWIRE Brasil (Iniciativa Jovem) 2026, backed by the startup programs of Cloudflare, MongoDB, ElevenLabs and Sentry.
+
+- **Cordélia Saúde** *(private)*. A digital paralegal for health law firms. It organizes facts with their sources before any analysis, and the decision stays with the lawyer. Cloudflare Worker exposing an MCP server behind Cloudflare Access, 470+ commits since Sep 2026, 150+ test files, 6 CI workflows (including mutation testing with Stryker) and a 39 scenario eval suite that requires zero false accepts.
+- **Intimado** *(open source, coming soon)*. Finds court notices in DJEN, marks every slice as complete, incomplete or confirmed empty, and suggests deadlines with the full calculation. TypeScript monorepo with a SQLite ledger and a plugin for Claude Code, Codex and Antigravity. Recall benchmark with 50 synthetic notices and lawyer labels kept out of the agent's context. 18 ADRs.
+- **[syntelix.ia.br](https://syntelix.ia.br)**. An agent readable website with WebMCP, Markdown negotiation, `sitemap.md` and `llms.txt`. 160+ commits and 39 merged PRs.
+- **[orquestrar](https://github.com/Syntelix-AI/orquestrar)**. A skill that takes an AI task from a vague request to a verified artifact. More open skills and plugins at [syntelix-ai.github.io](https://github.com/Syntelix-AI/syntelix-ai.github.io).
+
+### 🔬 Research
+
+- **[MilpaTec](https://github.com/MilpaTec)**. Machine learning and chemometrics models for a smart water monitoring probe. I also ran an internal generative AI workshop for researchers from undergrad to PhD.
+- **[experimento-prompt-engineering](https://github.com/CafeSemCafeina/experimento-prompt-engineering)**. A reproducible prompt engineering and DSPy experiment on sentiment analysis.
+- **Interview scheduler** *(UFRJ course project)*. Scheduling modeled as constraint satisfaction with OR-Tools CP-SAT, with an LLM explaining each interview panel.
+
+### 🎙️ Community
+
+- Founder of **IBIAA** (Brazilian Institute of AI in Law) and co-host of *Beyond the Chat*, a weekly live show on agentic operations for legal professionals.
+- Student representative at the UFRJ panel on AI in research and theses (Nov 2026).
+
+## 🛠️ Tech I work with
+
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,ts,js,react,nodejs,cloudflare,workers,sqlite,postgres,fastapi,nextjs,vitest,githubactions,docker,linux&perline=8" alt="Python, TypeScript, JavaScript, React, Node.js, Cloudflare, Workers, SQLite, PostgreSQL, FastAPI, Next.js, Vitest, GitHub Actions, Docker, Linux" /></a>
+
+Day to day: Claude Code and Codex orchestrated with AGENTS.md, ADRs, hooks and CI as guardrails. MCP servers, evals with synthetic corpora and blind labels, Cloudflare Workers, D1, R2 and Queues.
+
+## 📫 Get in touch
+
+- LinkedIn: [linkedin.com/in/davidfiocchi](https://linkedin.com/in/davidfiocchi)
+- Website: [syntelix.ia.br](https://syntelix.ia.br)
+- Email: david.fiocchi@syntelix.ia.br
