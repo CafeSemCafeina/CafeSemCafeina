@@ -30,7 +30,7 @@ AI operations for law firms, serving 3 active firms with Claude based workflows.
 
 - Founder of **IBIAA** (Brazilian Institute of AI in Law) and co-host of *Beyond the Chat*, a weekly live show on agentic operations for legal professionals.
 - Helped build [Química ao Alcance das Mãos](https://gerador-3d-de-quimica-para-braille.vercel.app/), an assistive tool by André Gaito that turns chemical formulas into 3D printable Braille models following the Brazilian Chemistry Braille Code.
-- Student representative at the UFRJ panel on AI in research and theses (Nov 2026).
+- One of the 10 student panelists, representing the Institute of Computing, at the [UFRJ institutional debate on generative AI in theses and dissertations](https://conexao.ufrj.br/2026/09/ufrj-debate-uso-da-inteligencia-artificial-na-producao-academica/) (Nov 2026).
 
 ## 🛠️ Tech I work with
 
