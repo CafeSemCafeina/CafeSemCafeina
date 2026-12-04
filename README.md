@@ -34,7 +34,7 @@ AI operations for law firms, serving 3 active firms with Claude based workflows.
 
 ## 🛠️ Tech I work with
 
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,ts,js,react,nodejs,cloudflare,workers,sqlite,postgres,fastapi,nextjs,vitest,githubactions,docker,linux&perline=8" alt="Python, TypeScript, JavaScript, React, Node.js, Cloudflare, Workers, SQLite, PostgreSQL, FastAPI, Next.js, Vitest, GitHub Actions, Docker, Linux" /></a>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,pytorch,ts,js,react,nodejs,cloudflare,workers,sqlite,postgres,fastapi,nextjs,vitest,githubactions,docker,linux&perline=8" alt="Python, PyTorch, TypeScript, JavaScript, React, Node.js, Cloudflare, Workers, SQLite, PostgreSQL, FastAPI, Next.js, Vitest, GitHub Actions, Docker, Linux" /></a>
 
 Day to day: Claude Code and Codex orchestrated with AGENTS.md, ADRs, hooks and CI as guardrails. MCP servers, evals with synthetic corpora and blind labels, Cloudflare Workers, D1, R2 and Queues.
 
