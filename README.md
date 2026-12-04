@@ -14,7 +14,7 @@
 
 AI operations for law firms, serving 3 active firms with Claude based workflows. One of the 5 highlighted projects at Shell LiveWIRE Brasil (Iniciativa Jovem) 2026, backed by the startup programs of Cloudflare, MongoDB, ElevenLabs and Sentry.
 
-- **Cordélia Saúde** *(private)*. A digital paralegal for health law firms. It organizes facts with their sources before any analysis, and the decision stays with the lawyer. Cloudflare Worker exposing an MCP server behind Cloudflare Access, 470+ commits since Sep 2026, 150+ test files, 6 CI workflows (including mutation testing with Stryker) and a 39 scenario eval suite that requires zero false accepts.
+- **[Cordélia Saúde](https://syntelix.ia.br/direito-da-saude)** *(private code, [live demo](https://syntelix.ia.br/direito-da-saude/demonstracao))*. A digital paralegal for health law firms. It organizes facts with their sources before any analysis, and the decision stays with the lawyer. Cloudflare Worker exposing an MCP server behind Cloudflare Access, 470+ commits since Sep 2026, 150+ test files, 6 CI workflows (including mutation testing with Stryker) and a 39 scenario eval suite that requires zero false accepts.
 - **Intimado** *(open source, coming soon)*. Finds court notices in DJEN, marks every slice as complete, incomplete or confirmed empty, and suggests deadlines with the full calculation. TypeScript monorepo with a SQLite ledger and a plugin for Claude Code, Codex and Antigravity. Recall benchmark with 50 synthetic notices and lawyer labels kept out of the agent's context. 18 ADRs.
 - **[syntelix.ia.br](https://syntelix.ia.br)**. An agent readable website with WebMCP, Markdown negotiation, `sitemap.md` and `llms.txt`. 160+ commits and 39 merged PRs.
 - **[orquestrar](https://github.com/Syntelix-AI/orquestrar)**. A skill that takes an AI task from a vague request to a verified artifact. More open skills and plugins at [syntelix-ai.github.io](https://github.com/Syntelix-AI/syntelix-ai.github.io).
@@ -23,7 +23,7 @@ AI operations for law firms, serving 3 active firms with Claude based workflows.
 
 - **[MilpaTec](https://github.com/MilpaTec)**. Machine learning and chemometrics models for a smart water monitoring probe. I also ran an internal generative AI workshop for researchers from undergrad to PhD.
 - **[experimento-prompt-engineering](https://github.com/CafeSemCafeina/experimento-prompt-engineering)**. A reproducible prompt engineering and DSPy experiment on sentiment analysis.
-- **Interview scheduler** *(UFRJ course project)*. Scheduling modeled as constraint satisfaction with OR-Tools CP-SAT, with an LLM explaining each interview panel.
+- **Interview scheduling agent for Minerva eRacing** *(UFRJ course project, team of 6, deployed for the team)*. Scheduling modeled as constraint satisfaction with OR-Tools CP-SAT, with an LLM explaining each interview panel.
 
 ### 🎙️ Community
 
