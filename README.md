@@ -3,7 +3,7 @@
 ### AI Engineer · Founder of [Syntelix](https://syntelix.ia.br)
 
 * ⚖️  Building AI agents for legal operations in Brazil
-* 🧪  Agents write the code, tests and evals decide what ships
+* 🧪  Agents write the code, tests, evals and experiments decide what ships
 * 🎓  Mathematical and Earth Sciences (BCMT) at [UFRJ](https://ufrj.br)
 * 🌎  Based in Rio de Janeiro 🇧🇷
 * 🧭  Project rule I live by: *"a collection error never becomes 'no results'"*
